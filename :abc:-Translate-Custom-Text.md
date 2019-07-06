@@ -1,7 +1,7 @@
 # Translate Custom Message # 
 
-  ###  Translates a custom message entered by user. ###
-  
+  Translates a custom message entered by user.
+
   ### Commands ###
     - !t this: [msg]
     - !t this to [lang] from [lang]: [msg]
