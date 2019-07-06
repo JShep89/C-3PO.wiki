@@ -16,61 +16,6 @@ Welcome to the C-3PO wiki!
    `* ${cmd} last to english, german, french \n` +
    `* ${cmd} last -6 to english from german` +
    "```";
-   //
-   // Custom message (this)
-   //
-
-   const custom =
-   `__**Translate Custom Message**__\n\n` +
-   `Translates a custom message entered by user.\n` +
-   "```md\n" +
-
-   `# Command\n` +
-   `> ${cmd} this: [msg] \n` +
-   `> ${cmd} this to [lang] from [lang]: [msg] \n\n` +
-
-   `# Parameters\n` +
-   `> to [lang] - defaults to server default language\n` +
-   `> to [lang, lang, ...] - translates to multiple languages\n` +
-   `> from [lang] - defaults to automatic detection\n\n` +
-
-   `# Examples\n` +
-   `* ${cmd} this: bonjour \n` +
-   `* ${cmd} this to spanish: hello world \n` +
-   `* ${cmd} this to arabic, hebrew: I love you \n` +
-   `* ${cmd} this to de from en: how are you? \n` +
-   "```";
-
-   //
-   // Auto translate (channel)
-   //
-
-   const auto =
-   `__**Auto Translate Channels/Users**__\n\n` +
-   `Automatically translates any new messages in channel and forwards them ` +
-   `to you. Admins/mods can set forwarding to other channels or users in ` +
-   `server. Messages in forwarded channels will also be sent back to origin*.` +
-   "```md\n" +
-
-   `# Command\n` +
-   `> ${cmd} channel \n` +
-   `> ${cmd} channel to [lang] from [lang] for [me/@/#] \n` +
-   `> ${cmd} stop for [me/@/#] \n\n` +
-
-   `# Parameters\n` +
-   `> to [lang] - defaults to server default language\n` +
-   `> from [lang] -  language to translate from \n` +
-   `> for [me/@/#] - defaults to "me", admins can use mentions \n\n` +
-
-   `# Examples\n` +
-   `* ${cmd} channel to english from chinese \n` +
-   `* ${cmd} channel to en from de for #englishChannel \n` +
-   `* ${cmd} channel to de from en for @steve \n` +
-   `* ${cmd} channel to en from ru for #ch1, #ch2, #usr1 \n` +
-   "```" +
-   "\n* Translated messages that are forwarded to users include a special id " +
-   "for replying. Simply copy the code and paste into DM window before your " +
-   "message to send a response, example: `XX123: your message here`.";
 
    //
    // Auto translate (stop)
