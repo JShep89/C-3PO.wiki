@@ -1,9 +1,4 @@
 Welcome to the C-3PO wiki!
-  `__**Translate Last Message(s)**__\n\n` +
-   `Translates last message chain(s) in channel. A chain is a collection of ` +
-   `messages by the same author, to keep things simple.\n` +
-   "```md\n" +
-
    `# Command\n` +
    `> ${cmd} last \n` +
    `> ${cmd} last [n] to [lang] from [lang] \n\n` +
@@ -21,16 +16,6 @@ Welcome to the C-3PO wiki!
    `* ${cmd} last to english, german, french \n` +
    `* ${cmd} last -6 to english from german` +
    "```";
-
-   //
-   // Flag Emoji Reaction
-   //
-
-   const react =
-   `__**Translate by reaction**__\n\n` +
-   `Translates a message in the server when you react to it with a ` +
-   `flag emoji. For example: :flag_ca:, :flag_it:, :flag_eg:, :flag_jp:`;
-
    //
    // Custom message (this)
    //
