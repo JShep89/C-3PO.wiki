@@ -1,14 +1,20 @@
-**Translate Last Message(s)** 
+# **Translate Last Message(s)** #
+  - Translates last message chain(s) in channel.
+  - A chain is a collection of messages by the same author, to keep things simple.
 
-Translates last message chain(s) in channel. A chain is a collection of messages by the same author, to keep things simple.
+   ### **Command** ###
+  - !t last
+  - !t last [n] to [lang] from [lang]
 
-!t last(defaults to server default language)
+  ### **Parameters** ###
+   - to [lang] - defaults to server default language
+   - to [lang, lang, ...] - translates to multiple languages
+   - from [lang] - defaults to automatic detection
+   - [n] - number of chains to translate, default is 1
+   - [-n] - negative number means only one chain is translated
 
-!t last to english
-
-!t last 6 to english
--can translate a specified number of messages
-
-!t last to english from french
-
-!t last to english, german, french
+   ### **Examples** ###
+   - !t last 2
+   - !t last to english
+   - !t last to english, german, french
+   - !t last -6 to english from german
