@@ -1,1 +1,6 @@
-df
+- [:abc:-Custom Translate](https://github.com/JShep89/C-3PO/wiki/:abc:-Translate-Custom-Text)
+- [:arrow_double_up:-Translate last](https://github.com/JShep89/C-3PO/wiki/:arrow_double_up:-Translate-Last-Message)
+- [:flag_white:-Translate by Reacting](https://github.com/JShep89/C-3PO/wiki/:flag_white:-Translate-by-Reacting-new)
+- [:hash:-Auto Translate](https://github.com/JShep89/C-3PO/wiki/:hash:-Translate-Channel-(Automatic)))
+- [:gear:-Settings](https://github.com/JShep89/C-3PO/wiki/:gear:-Settings)
+- [:wrench:-Misc. Commands](https://github.com/JShep89/C-3PO/wiki/Misc.-Commands)
